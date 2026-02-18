@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Task Manager</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <div class="hero-text">
+          <p class="eyebrow">Stay organized, stay calm</p>
+          <h1>Smart Task Manager</h1>
+          <p class="subtitle">A clean and simple task manager built with HTML, CSS, and JavaScript.</p>
+        </div>
+        <button id="themeToggle" class="ghost-btn" aria-pressed="false">Toggle Dark Mode</button>
+      </header>
+
+      <main class="card">
+        <section class="input-row">
+          <div class="input-wrap">
+            <label class="sr-only" for="taskInput">Add a new task</label>
+            <input id="taskInput" type="text" placeholder="Type a task and press Enter" autocomplete="off" />
+            <span id="inputHint" class="hint">Tip: press Enter to add quickly</span>
+          </div>
+          <button id="addTaskBtn" class="primary-btn">Add Task</button>
+        </section>
+
+        <section class="toolbar">
+          <div class="filters" role="group" aria-label="Task filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="pending">Pending</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+          </div>
+          <button id="clearAllBtn" class="danger-btn">Clear All</button>
+        </section>
+
+        <section class="status">
+          <div class="status-pill" id="taskCount">Total tasks: 0</div>
+          <p id="emptyMessage" class="empty">No tasks yet. Add one above!</p>
+        </section>
+
+        <ul id="taskList" class="task-list" aria-live="polite"></ul>
+      </main>
+
+      <footer class="footer">
+        <p>Built with vanilla JavaScript. Keep it simple, keep it smart.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
